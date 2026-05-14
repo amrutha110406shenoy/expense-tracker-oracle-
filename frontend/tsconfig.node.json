@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "skipLibCheck": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler", // Change "node10" to "Bundler"
+    "allowSyntheticDefaultImports": true
+  },
+  "include": ["vite.config.ts"]
+}
